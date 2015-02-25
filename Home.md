@@ -1,0 +1,1 @@
+Welcome to the BetterChat wiki! Here you will find all information on the BetterChat plugin.
